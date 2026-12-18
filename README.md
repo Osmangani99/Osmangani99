@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Osman Gani</h1>
-<h3 align="center">A passionate QA Engineer/SDET from New York</h3>
+<h3 align="center">A passionate QA Engineer/SDET </h3>
 <img align="right" alt"coding"width="400" src="https://www.google.com/imgres?imgurl=https%3A%2F%2Fmiro.medium.com%2Fmax%2F1360%2F0*7Q3yvSIv_t0ioJ-Z.gif&imgrefurl=https%3A%2F%2Fmedium.com%2Fswlh%2Fwhat-is-programming-d5aa8fb0f280&tbnid=KAywifT46CGFXM&vet=12ahUKEwjA3-66y7j8AhXmn3IEHTObCoYQMygSegUIARDJAg..i&docid=Q2g3c3EZrHGocM&w=680&h=428&q=animated%20coding%20gif&ved=2ahUKEwjA3-66y7j8AhXmn3IEHTObCoYQMygSegUIARDJAg">
 - ⚡ Fun fact **(●'◡'●)**
 
